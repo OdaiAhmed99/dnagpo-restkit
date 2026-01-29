@@ -1,0 +1,8 @@
+django
+djangorestframework
+markdown
+django-filter
+rest_framework_simplejwt
+djangorestframework-simplejwt
+channels
+channels-redis
